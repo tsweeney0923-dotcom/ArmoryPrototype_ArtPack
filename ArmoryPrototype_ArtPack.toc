@@ -1,0 +1,5 @@
+## Interface: 120001
+## Title: Armory Prototype Art Pack
+## Notes: Optional decorative artwork for Armory Prototype
+## Version: 0.1
+## LoadOnDemand: 0
