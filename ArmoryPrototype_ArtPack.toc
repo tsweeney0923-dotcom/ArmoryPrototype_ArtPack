@@ -3,3 +3,6 @@
 ## Notes: Optional decorative artwork for Armory Prototype
 ## Version: 0.1
 ## LoadOnDemand: 0
+## Dependencies: ArmoryPrototype
+
+ThemeRegistration.lua
